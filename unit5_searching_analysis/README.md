@@ -27,5 +27,15 @@ After completing the programming assignment, add this reflection to your initial
 Your reflection should be approximately 150–200 words and address the following questions:
 
 1. What concepts or skills did you learn while completing this assignment?
+    While working in this assignment I learned more about both linear search and binary search. I improved my 
+    understanding of algorithmic efficiency by learning how a linear search goes through the elements with a 
+    O(n) complexity and how a binary search cuts the search space in half multiple times which gives it a O(log n) complexity.
 2. What challenges did you encounter, and how did you overcome them?
+   The main challenge I encountered was handling boundary conditions, such as implementing binary search 
+   pointers (low, high, and mid). I overcame this by structuring the while (low <= high) loop condition and making sure 
+   that midpoints adjust properly without causing infinite loops or index out-of-bounds errors.
 3. Explain when to use linear versus binary search, including tradeoffs in real-world scenarios.
+   In real-world scenarios, choosing between these search methods can be critical for a project. When given a small or
+   unsorted list of elements, linear search is straightforward and the best option, but if the number of elements is a 
+   large one then binary search is much faster because how it reduces the search space, which reduces processing time
+   and resource consumption.
