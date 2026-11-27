@@ -28,7 +28,12 @@ def bubble_sort(lst):
     - Add meaningful comments.
 
     """
-    pass
+    list_copy = list(lst)
+    counter = 0
+    for i in list_copy:
+        for j in list_copy:
+            print(f"{counter, j}")
+            counter += 1
 
 
 def merge_sort(lst):
@@ -76,6 +81,9 @@ def main():
     # 3. Sort the list using Bubble Sort.
     # 4. Sort the same list using Merge Sort.
     # 5. Clearly label and display all results.
+    list = [0, 1, 2, 3, 4, 5, 6]
+    print(f"{list}")
+    print(f"{bubble_sort(list)}")
 
     print("\n=== DATASET #1 ===")
     print("TODO: Create an unsorted dataset and test both sorting algorithms.")
